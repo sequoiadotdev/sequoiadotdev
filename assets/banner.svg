@@ -9,8 +9,6 @@
         stroke="#818cf8" stroke-width="2" pathLength="2080"
         stroke-dasharray="70 2010" stroke-dashoffset="0" stroke-linecap="round"
         opacity="0.9">
-    <animate attributeName="stroke-dashoffset" from="0" to="-2080"
-             dur="7.5s" repeatCount="indefinite"/>
   </rect>
   <circle cx="112" cy="120" r="45.5" fill="none" stroke="#ffffff"
           stroke-opacity="0.6" stroke-width="1.2"/>
