@@ -21,7 +21,4 @@
         letter-spacing="2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">AI RESEARCHER &amp; SYSTEMS ENGINEER</text>
   <line x1="180" y1="124" x2="620" y2="124" stroke="#21262d" stroke-width="1"/>
   <text x="180" y="154" fill="#8b949e" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">- AI &amp; infrastructure</text><text x="180" y="180" fill="#8b949e" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">- language model architecture &amp; training research</text><text x="180" y="206" fill="#8b949e" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">- high-performance inference &amp; accelerator engineering</text><text x="180" y="232" fill="#8b949e" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">- from datacenter TPUs to on-device silicon</text>
-  <rect x="5" y="5" width="790" height="250" rx="12" fill="none" stroke="#818cf8" stroke-width="9" opacity="0.09"/>
-    <rect x="2.5" y="2.5" width="795" height="255" rx="13" fill="none" stroke="#818cf8" stroke-width="4" opacity="0.25"/>
-    <rect x="1" y="1" width="798" height="258" rx="14" fill="none" stroke="#818cf8" stroke-width="1.5" opacity="0.9"/>
 </svg>
