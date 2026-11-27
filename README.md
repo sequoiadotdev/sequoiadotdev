@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sequoiadotdev/sequoiadotdev/main/assets/banner.svg?v=1" width="800" alt="sequoiadotdev - AI Researcher & Systems Engineer" />
+  <img src="https://raw.githubusercontent.com/sequoiadotdev/sequoiadotdev/main/assets/banner.svg?v=20261127" width="800" alt="sequoiadotdev - AI Researcher & Systems Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sequoiadotdev/sequoiadotdev/main/assets/stack.svg?v=1" width="800" alt="Technology Stack" />
+  <img src="https://raw.githubusercontent.com/sequoiadotdev/sequoiadotdev/main/assets/stack.svg?v=20261127" width="800" alt="Technology Stack" />
 </p>
 
 <p align="center">
